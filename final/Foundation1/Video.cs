@@ -21,8 +21,6 @@ public class Video
         Console.WriteLine($"    Length (s): {_length}");
     }
 
-
-
     public void DisplayComments()
     {
         foreach (Comment comment in _comments)
